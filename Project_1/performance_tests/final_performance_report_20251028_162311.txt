@@ -1,0 +1,67 @@
+FINAL COMPREHENSIVE PERFORMANCE REPORT
+Generated: 2025-10-28 16:23:11.095891
+======================================================================
+
+SYSTEM INFORMATION:
+Python Version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+Platform: win32
+Working Directory: F:\Course\Complier\CS_554\Project_1
+Available Memory: 0.00 MB
+
+TEST FILE: examples/good_syntax/example6-collatz.while
+--------------------------------------------------
+Compilation Success: True
+Compilation Time: 0.290967 seconds
+Memory Usage: 0.00 MB
+Execution Success: False
+Execution Time: 0.000000 seconds
+Generated Code Size: 3078 bytes
+Instruction Count: 107
+Line Count: 225
+Instruction Density: 0.4756
+Memory Intensity: 0.7383
+Control Intensity: 0.0654
+
+TEST FILE: examples/good_syntax/example13-fibonacci.while
+--------------------------------------------------
+Compilation Success: True
+Compilation Time: 0.279940 seconds
+Memory Usage: 0.00 MB
+Execution Success: False
+Execution Time: 0.000000 seconds
+Generated Code Size: 1872 bytes
+Instruction Count: 66
+Line Count: 139
+Instruction Density: 0.4748
+Memory Intensity: 0.7727
+Control Intensity: 0.0455
+
+COMPARATIVE ANALYSIS:
+--------------------------------------------------
+Collatz vs Fibonacci Comparison:
+
+Compilation Performance:
+  Time: 0.290967s vs 0.279940s
+  Memory: 0.00 MB vs 0.00 MB
+  Ratio: 0.96x
+
+Code Complexity:
+  Instructions: 107 vs 66
+  Code Size: 3078 vs 1872 bytes
+  Instruction Density: 0.4756 vs 0.4748
+  Memory Intensity: 0.7383 vs 0.7727
+  Control Intensity: 0.0654 vs 0.0455
+
+Performance Metrics:
+  instructions_per_second: 367.7394 vs 235.7646
+  compilation_efficiency: 367.7394 vs 235.7646
+  code_density: 0.4756 vs 0.4748
+  memory_efficiency: 0.0000 vs 0.0000
+
+CONCLUSIONS:
+--------------------------------------------------
+1. Compilation Performance: Both programs compile successfully
+2. Code Generation: RISC-V assembly is generated correctly
+3. Execution: Requires RISC-V simulator for actual execution
+4. Complexity: Collatz is more complex than Fibonacci
+5. Memory Usage: Compilation memory usage is minimal

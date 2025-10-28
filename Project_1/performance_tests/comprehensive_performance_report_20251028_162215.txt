@@ -1,0 +1,36 @@
+COMPREHENSIVE PERFORMANCE TEST REPORT
+Generated: 2025-10-28 16:22:15.546558
+============================================================
+
+SYSTEM INFORMATION:
+Python Version: 3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]
+Platform: win32
+Working Directory: F:\Course\Complier\CS_554\Project_1
+
+TEST FILE: examples/good_syntax/example6-collatz.while
+----------------------------------------
+Compilation Success: True
+Compilation Time: 0.2474 seconds
+Execution Success: False
+Execution Time: 0.0000 seconds
+Generated Code Size: 3078 bytes
+Instruction Count: 107
+Line Count: 225
+
+TEST FILE: examples/good_syntax/example13-fibonacci.while
+----------------------------------------
+Compilation Success: True
+Compilation Time: 0.2057 seconds
+Execution Success: False
+Execution Time: 0.0000 seconds
+Generated Code Size: 1872 bytes
+Instruction Count: 66
+Line Count: 139
+
+SUMMARY COMPARISON:
+----------------------------------------
+Collatz vs Fibonacci:
+Compilation Time: 0.2474s vs 0.2057s
+Execution Time: 0.0000s vs 0.0000s
+Code Size: 3078 vs 1872 bytes
+Instructions: 107 vs 66

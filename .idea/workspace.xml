@@ -1,12 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="c9606aad-d60c-4d69-8418-02e9c93f7c20" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/codegen.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/codegen.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Project_1/compiler.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/compiler.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Project_1/dot_graphiic.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/concat.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/concat.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/extra_seq_symbol2.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/extra_seq_symbol2.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_characters.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_characters.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_numbers.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_numbers.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_operators.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_operators.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_strings.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_strings.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_variables.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/invalid_variables.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/no-terminators.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/no-terminators.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/non-statement.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/non-statement.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/special_characters.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/special_characters.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/unclosed_comments.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/unclosed_comments.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/bad_syntax/unicode_characters.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/bad_syntax/unicode_characters.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-arith_assign_and_bool_assign.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-arith_assign_and_bool_assign.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else_and_while_do.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-assign_and_if_else_and_while_do.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-seq_of_four_assignments.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-seq_of_four_assignments.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-seq_of_four_assignments.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-seq_of_four_assignments.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-single_assignment.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-single_assignment.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-single_assignment.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example-single_assignment.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example1-factorial.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example1-factorial.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example1-factorial.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example1-factorial.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example13-fibonacci.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example13-fibonacci.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example13-fibonacci.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example13-fibonacci.while" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example6-collatz.s" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example6-collatz.s" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/examples/good_syntax/example6-collatz.while" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/examples/good_syntax/example6-collatz.while" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Project_1/parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/parser.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Project_1/tests/test_parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/tests/test_parser.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Project_1/tests/test_scanner.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/tests/test_scanner.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/pda.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/pda.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Project_1/scanner.py" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/scanner.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Project_1/tree.dot" beforeDir="false" afterPath="$PROJECT_DIR$/Project_1/tree.dot" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -17,9 +47,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="344ZMiAOCKq1WMxID0Dms90SB9T" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -31,7 +61,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "F:/Course/Complier/CS_554"
+    "last_opened_file_path": "F:/Course/Complier/Clone"
   }
 }]]></component>
   <component name="SharedIndexes">

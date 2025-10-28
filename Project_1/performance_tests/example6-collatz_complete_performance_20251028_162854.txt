@@ -1,0 +1,183 @@
+Complete Performance Test Results for examples/good_syntax/example6-collatz.while
+Test Time: 2025-10-28 16:28:54.258087
+============================================================
+
+COMPILATION PERFORMANCE:
+Success: True
+Compilation Time: 0.115536 seconds
+Memory Start: 0.00 MB
+Memory End: 0.00 MB
+Memory Delta: 0.00 MB
+Return Code: 0
+
+EXECUTION PERFORMANCE:
+Success: False
+Execution Time: 0.000000 seconds
+GCC Compile Time: 0.186140 seconds
+Compile Memory Delta: 0.00 MB
+Errors: GCC compilation failed: examples/good_syntax/example6-collatz.c:4:30: error: unknown type name 'int64_t'
+    4 | extern void example6_collatz(int64_t *var_arr);
+      |                              ^~~~~~~
+examples/good_syntax/example6-collatz.c:3:1: note: 'int64_t' is defined in header '<stdint.h>'; this is probably fixable by adding '#include <stdint.h>'
+    2 | #include <stdlib.h>
+  +++ |+#include <stdint.h>
+    3 | 
+examples/good_syntax/example6-collatz.c: In function 'main':
+examples/good_syntax/example6-collatz.c:16:5: error: unknown type name 'int64_t'
+   16 |     int64_t var_array[6];
+      |     ^~~~~~~
+examples/good_syntax/example6-collatz.c:16:5: note: 'int64_t' is defined in header '<stdint.h>'; this is probably fixable by adding '#include <stdint.h>'
+examples/good_syntax/example6-collatz.c:33:5: error: implicit declaration of function 'example6_collatz' [-Wimplicit-function-declaration]
+   33 |     example6_collatz(var_array);
+      |     ^~~~~~~~~~~~~~~~
+examples/good_syntax/example6-collatz.s: Assembler messages:
+examples/good_syntax/example6-collatz.s:5: Error: no such instruction: `addi sp,sp,-8'
+examples/good_syntax/example6-collatz.s:10: Error: no such instruction: `ld t0,0(a0)'
+examples/good_syntax/example6-collatz.s:11: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:14: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:15: Error: no such instruction: `sd t0,8(a0)'
+examples/good_syntax/example6-collatz.s:18: Error: no such instruction: `li t0,0'
+examples/good_syntax/example6-collatz.s:19: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:22: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:23: Error: no such instruction: `sd t0,40(a0)'
+examples/good_syntax/example6-collatz.s:31: Error: no such instruction: `ld t0,8(a0)'
+examples/good_syntax/example6-collatz.s:32: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:35: Error: no such instruction: `li t0,1'
+examples/good_syntax/example6-collatz.s:36: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:39: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:40: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:41: Error: no such instruction: `slt t0,t1,t0'
+examples/good_syntax/example6-collatz.s:42: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:43: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:45: Error: no such instruction: `beqz t0,end_label_1'
+examples/good_syntax/example6-collatz.s:50: Error: no such instruction: `ld t0,8(a0)'
+examples/good_syntax/example6-collatz.s:51: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:54: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:55: Error: no such instruction: `sd t0,32(a0)'
+examples/good_syntax/example6-collatz.s:58: Error: no such instruction: `li t0,0'
+examples/good_syntax/example6-collatz.s:59: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:62: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:63: Error: no such instruction: `sd t0,24(a0)'
+examples/good_syntax/example6-collatz.s:71: Error: no such instruction: `ld t0,32(a0)'
+examples/good_syntax/example6-collatz.s:72: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:75: Error: no such instruction: `li t0,1'
+examples/good_syntax/example6-collatz.s:76: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:79: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:80: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:81: Error: no such instruction: `slt t0,t1,t0'
+examples/good_syntax/example6-collatz.s:82: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:83: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:85: Error: no such instruction: `beqz t0,end_label_2'
+examples/good_syntax/example6-collatz.s:90: Error: no such instruction: `ld t0,32(a0)'
+examples/good_syntax/example6-collatz.s:91: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:94: Error: no such instruction: `li t0,2'
+examples/good_syntax/example6-collatz.s:95: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:98: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:99: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:100: Error: too many memory references for `sub'
+examples/good_syntax/example6-collatz.s:101: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:104: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:105: Error: no such instruction: `sd t0,32(a0)'
+examples/good_syntax/example6-collatz.s:108: Error: no such instruction: `ld t0,24(a0)'
+examples/good_syntax/example6-collatz.s:109: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:112: Error: no such instruction: `li t0,1'
+examples/good_syntax/example6-collatz.s:113: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:116: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:117: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:118: Error: too many memory references for `add'
+examples/good_syntax/example6-collatz.s:119: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:122: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:123: Error: no such instruction: `sd t0,24(a0)'
+examples/good_syntax/example6-collatz.s:125: Error: no such instruction: `j while_label_2'
+examples/good_syntax/example6-collatz.s:133: Error: no such instruction: `ld t0,32(a0)'
+examples/good_syntax/example6-collatz.s:134: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:137: Error: no such instruction: `li t0,0'
+examples/good_syntax/example6-collatz.s:138: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:141: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:142: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:143: Error: too many memory references for `sub'
+examples/good_syntax/example6-collatz.s:144: Error: no such instruction: `seqz t0,t0'
+examples/good_syntax/example6-collatz.s:145: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:146: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:148: Error: no such instruction: `beqz t0,else_label_3'
+examples/good_syntax/example6-collatz.s:151: Error: no such instruction: `ld t0,24(a0)'
+examples/good_syntax/example6-collatz.s:152: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:155: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:156: Error: no such instruction: `sd t0,8(a0)'
+examples/good_syntax/example6-collatz.s:157: Error: no such instruction: `j end_label_3'
+examples/good_syntax/example6-collatz.s:162: Error: no such instruction: `li t0,3'
+examples/good_syntax/example6-collatz.s:163: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:166: Error: no such instruction: `ld t0,8(a0)'
+examples/good_syntax/example6-collatz.s:167: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:170: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:171: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:172: Error: too many memory references for `mul'
+examples/good_syntax/example6-collatz.s:173: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:176: Error: no such instruction: `li t0,1'
+examples/good_syntax/example6-collatz.s:177: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:180: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:181: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:182: Error: too many memory references for `add'
+examples/good_syntax/example6-collatz.s:183: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:186: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:187: Error: no such instruction: `sd t0,8(a0)'
+examples/good_syntax/example6-collatz.s:192: Error: no such instruction: `ld t0,40(a0)'
+examples/good_syntax/example6-collatz.s:193: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:196: Error: no such instruction: `li t0,1'
+examples/good_syntax/example6-collatz.s:197: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example6-collatz.s:200: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example6-collatz.s:201: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:202: Error: too many memory references for `add'
+examples/good_syntax/example6-collatz.s:203: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:206: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:207: Error: no such instruction: `sd t0,40(a0)'
+examples/good_syntax/example6-collatz.s:209: Error: no such instruction: `j while_label_1'
+examples/good_syntax/example6-collatz.s:215: Error: no such instruction: `ld t0,40(a0)'
+examples/good_syntax/example6-collatz.s:216: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example6-collatz.s:219: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example6-collatz.s:220: Error: no such instruction: `sd t0,16(a0)'
+examples/good_syntax/example6-collatz.s:223: Error: no such instruction: `addi sp,sp,8'
+
+
+ASSEMBLY CODE ANALYSIS:
+File Size: 3078 bytes
+Total Lines: 225
+Instruction Lines: 107
+Comment Lines: 51
+Label Count: 7
+
+Instruction Categories:
+  arithmetic: 8
+  memory: 79
+  control: 7
+  logical: 0
+  comparison: 3
+  other: 10
+
+Top Instructions:
+  ld: 40
+  sd: 39
+  li: 10
+  beqz: 3
+  add: 3
+  j: 3
+  addi: 2
+  slt: 2
+  sub: 2
+  seqz: 1
+
+Complexity Metrics:
+  instruction_density: 0.4756
+  instruction_diversity: 12.0000
+  comment_ratio: 0.2267
+  label_density: 0.0654
+  memory_intensity: 0.7383
+  control_intensity: 0.0654
+  arithmetic_intensity: 0.0748
+
+PERFORMANCE SUMMARY:
+instructions_per_second: 926.1223
+compilation_efficiency: 926.1223
+code_density: 0.4756
+memory_efficiency: 0.0000
+

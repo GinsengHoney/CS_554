@@ -1,0 +1,23 @@
+Performance Test Results for examples/good_syntax/example6-collatz.while
+Test Time: 2025-10-28 16:21:51.022360
+==================================================
+
+COMPILATION RESULTS:
+Success: True
+Time: 0.4635 seconds
+Return Code: 0
+
+EXECUTION RESULTS:
+Success: False
+Execution Time: 0.0000 seconds
+Errors: Missing example6-collatz.s or example6-collatz.c files
+
+CODE ANALYSIS:
+Assembly File Exists: False
+C File Exists: False
+Assembly Size: 0 bytes
+C Size: 0 bytes
+Total Lines: 0
+Instruction Count: 0
+Instruction Types:
+Complexity Metrics:

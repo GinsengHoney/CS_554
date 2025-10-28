@@ -1,0 +1,118 @@
+Performance Test Results for examples/good_syntax/example13-fibonacci.while
+Test Time: 2025-10-28 16:22:15.536386
+==================================================
+
+COMPILATION RESULTS:
+Success: True
+Time: 0.2057 seconds
+Return Code: 0
+
+EXECUTION RESULTS:
+Success: False
+Execution Time: 0.0000 seconds
+GCC Compile Time: 0.5206 seconds
+Errors: GCC compilation failed: examples/good_syntax/example13-fibonacci.c:4:33: error: unknown type name 'int64_t'
+    4 | extern void example13_fibonacci(int64_t *var_arr);
+      |                                 ^~~~~~~
+examples/good_syntax/example13-fibonacci.c:3:1: note: 'int64_t' is defined in header '<stdint.h>'; this is probably fixable by adding '#include <stdint.h>'
+    2 | #include <stdlib.h>
+  +++ |+#include <stdint.h>
+    3 | 
+examples/good_syntax/example13-fibonacci.c: In function 'main':
+examples/good_syntax/example13-fibonacci.c:16:5: error: unknown type name 'int64_t'
+   16 |     int64_t var_array[6];
+      |     ^~~~~~~
+examples/good_syntax/example13-fibonacci.c:16:5: note: 'int64_t' is defined in header '<stdint.h>'; this is probably fixable by adding '#include <stdint.h>'
+examples/good_syntax/example13-fibonacci.c:33:5: error: implicit declaration of function 'example13_fibonacci' [-Wimplicit-function-declaration]
+   33 |     example13_fibonacci(var_array);
+      |     ^~~~~~~~~~~~~~~~~~~
+examples/good_syntax/example13-fibonacci.s: Assembler messages:
+examples/good_syntax/example13-fibonacci.s:5: Error: no such instruction: `addi sp,sp,-8'
+examples/good_syntax/example13-fibonacci.s:10: Error: no such instruction: `li t0,0'
+examples/good_syntax/example13-fibonacci.s:11: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:14: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:15: Error: no such instruction: `sd t0,0(a0)'
+examples/good_syntax/example13-fibonacci.s:18: Error: no such instruction: `li t0,1'
+examples/good_syntax/example13-fibonacci.s:19: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:22: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:23: Error: no such instruction: `sd t0,8(a0)'
+examples/good_syntax/example13-fibonacci.s:26: Error: no such instruction: `li t0,0'
+examples/good_syntax/example13-fibonacci.s:27: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:30: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:31: Error: no such instruction: `sd t0,40(a0)'
+examples/good_syntax/example13-fibonacci.s:39: Error: no such instruction: `ld t0,16(a0)'
+examples/good_syntax/example13-fibonacci.s:40: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:43: Error: no such instruction: `ld t0,40(a0)'
+examples/good_syntax/example13-fibonacci.s:44: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example13-fibonacci.s:47: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example13-fibonacci.s:48: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:49: Error: too many memory references for `sub'
+examples/good_syntax/example13-fibonacci.s:50: Error: no such instruction: `seqz t0,t0'
+examples/good_syntax/example13-fibonacci.s:51: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:54: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:55: Error: no such instruction: `seqz t0,t0'
+examples/good_syntax/example13-fibonacci.s:56: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:57: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:59: Error: no such instruction: `beqz t0,end_label_1'
+examples/good_syntax/example13-fibonacci.s:64: Error: no such instruction: `ld t0,0(a0)'
+examples/good_syntax/example13-fibonacci.s:65: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:68: Error: no such instruction: `ld t0,8(a0)'
+examples/good_syntax/example13-fibonacci.s:69: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example13-fibonacci.s:72: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example13-fibonacci.s:73: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:74: Error: too many memory references for `add'
+examples/good_syntax/example13-fibonacci.s:75: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:78: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:79: Error: no such instruction: `sd t0,32(a0)'
+examples/good_syntax/example13-fibonacci.s:82: Error: no such instruction: `ld t0,8(a0)'
+examples/good_syntax/example13-fibonacci.s:83: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:86: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:87: Error: no such instruction: `sd t0,0(a0)'
+examples/good_syntax/example13-fibonacci.s:90: Error: no such instruction: `ld t0,32(a0)'
+examples/good_syntax/example13-fibonacci.s:91: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:94: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:95: Error: no such instruction: `sd t0,8(a0)'
+examples/good_syntax/example13-fibonacci.s:98: Error: no such instruction: `ld t0,16(a0)'
+examples/good_syntax/example13-fibonacci.s:99: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:102: Error: no such instruction: `li t0,1'
+examples/good_syntax/example13-fibonacci.s:103: Error: no such instruction: `sd t0,8(sp)'
+examples/good_syntax/example13-fibonacci.s:106: Error: no such instruction: `ld t1,8(sp)'
+examples/good_syntax/example13-fibonacci.s:107: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:108: Error: too many memory references for `sub'
+examples/good_syntax/example13-fibonacci.s:109: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:112: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:113: Error: no such instruction: `sd t0,16(a0)'
+examples/good_syntax/example13-fibonacci.s:116: Error: no such instruction: `li t0,0'
+examples/good_syntax/example13-fibonacci.s:117: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:120: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:121: Error: no such instruction: `sd t0,40(a0)'
+examples/good_syntax/example13-fibonacci.s:123: Error: no such instruction: `j while_label_1'
+examples/good_syntax/example13-fibonacci.s:129: Error: no such instruction: `ld t0,0(a0)'
+examples/good_syntax/example13-fibonacci.s:130: Error: no such instruction: `sd t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:133: Error: no such instruction: `ld t0,0(sp)'
+examples/good_syntax/example13-fibonacci.s:134: Error: no such instruction: `sd t0,24(a0)'
+examples/good_syntax/example13-fibonacci.s:137: Error: no such instruction: `addi sp,sp,8'
+
+
+CODE ANALYSIS:
+Assembly File Exists: True
+C File Exists: True
+Assembly Size: 1872 bytes
+C Size: 1486 bytes
+Total Lines: 139
+Instruction Count: 66
+Instruction Types:
+  addi: 2
+  li: 5
+  sd: 26
+  ld: 25
+  sub: 2
+  seqz: 2
+  beqz: 1
+  add: 1
+  j: 1
+  ret: 1
+Complexity Metrics:
+  instruction_density: 0.4748201438848921
+  unique_instructions: 10
+  most_common_instruction: sd

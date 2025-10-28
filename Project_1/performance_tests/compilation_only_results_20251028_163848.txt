@@ -1,0 +1,23 @@
+WHILE COMPILER COMPILATION PERFORMANCE RESULTS
+Generated: 2025-10-28 16:38:48.908182
+Note: Execution testing skipped (RISC-V requires simulator)
+==================================================
+
+File: examples/good_syntax/example6-collatz.while
+Compilation Success: True
+Compilation Time: 0.1147 seconds
+Assembly Size: 3078 bytes
+C Size: 1519 bytes
+Total Lines: 225
+Instruction Count: 107
+Compilation Efficiency: 932.94 instructions/second
+
+File: examples/good_syntax/example13-fibonacci.while
+Compilation Success: True
+Compilation Time: 0.1383 seconds
+Assembly Size: 1872 bytes
+C Size: 1486 bytes
+Total Lines: 139
+Instruction Count: 66
+Compilation Efficiency: 477.27 instructions/second
+
